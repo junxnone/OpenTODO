@@ -19,3 +19,5 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+# Native plugin classes are found by reflection: never strip or rename them in release builds.
+-keep class com.opentodo.app.** { *; }

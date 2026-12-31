@@ -14,6 +14,7 @@
 | [04-challenges-and-risks.md](04-challenges-and-risks.md) | 技术难点与风险 |
 | [05-progress.md](05-progress.md) | 开发进度、决策记录、待确认问题 |
 | [06-github-app-setup.md](06-github-app-setup.md) | 注册 GitHub App(Device Flow 登录),含 2027-01-05 的时间窗口说明 |
+| [07-release.md](07-release.md) | 发布与构建:GitHub Actions、打标签发布、APK 签名 |
 
 ## 核心概念映射(Todo ↔ GitHub)
 
