@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">"OpenTODO"</string>
+    <string name="main_activity_title">"OpenTODO"</string>
+    <string name="widget_description">This week: week view, lunar dates, the selected day\'s todos</string>
+</resources>

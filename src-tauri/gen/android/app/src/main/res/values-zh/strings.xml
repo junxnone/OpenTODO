@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">"开源清单"</string>
+    <string name="main_activity_title">"开源清单"</string>
+    <string name="widget_description">本周待办:周视图、农历、当天待办</string>
+</resources>

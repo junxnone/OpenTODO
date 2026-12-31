@@ -1,0 +1,30 @@
+# deps / build
+node_modules/
+dist/
+target/
+src-tauri/gen/android/.gradle/
+src-tauri/gen/android/.kotlin/
+src-tauri/gen/android/build/
+src-tauri/gen/android/app/build/
+*.apk
+*.aab
+
+# secrets - never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.keystore
+*.jks
+keystore.properties
+local.properties
+
+# local data
+*.db
+*.sqlite
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+*.log
